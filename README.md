@@ -11,6 +11,18 @@ Freenove ESP32 Board can be uploaded code using Arduino® IDE.
 
 <img src='Freenove_ESP32_WROOM_Board_Pinout.png' width='100%'/>
 
+As of the time this tutorial was written, the Freenove ESP32 WROOM Board is available in three flash memory capacity options: 4 MB, 8 MB, and 16 MB. The three versions can be easily distinguished by their respective board colors, while their functional pins and electrical characteristics remain identical.
+
+|                    **4MB**                    |                    **8MB**                    |                   **16MB**                    |
+| :-------------------------------------------: | :-------------------------------------------: | :-------------------------------------------: |
+| <img src='Picture\FNK0090A.png' width='82%'/> | <img src='Picture\FNK0090H.png' width='80%'/> | <img src='Picture\FNK0090P.png' width='78%'/> |
+
+**Notes:**
+
+1. All versions are fully compatible with all projects we provide for the Freenove ESP32 WROOM Board, regardless of flash memory capacity.
+
+2. For personal projects, you can choose the board version with the appropriate flash memory capacity based on your actual code size and storage requirements.
+
 ### Download
 
 Click the green "Code" button, then click "Download ZIP" button in the pop-up window.  
