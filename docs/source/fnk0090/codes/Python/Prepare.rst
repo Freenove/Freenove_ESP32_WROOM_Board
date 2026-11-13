@@ -18,7 +18,7 @@ ESP32-WROOM
 ESP32-WROOM has launched a total of two antenna packages, PCB on-board antenna and IPEX antenna respectively. The PCB on-board antenna is an integrated antenna in the chip module itself, so it is convenient to carry and design. The IPEX antenna is a metal antenna derived from the integrated antenna of the chip module itself, which is used to enhance the signal of the module.
 
 .. list-table:: 
-   :width: 80%
+   :width: 60%
    :header-rows: 1 
    :align: center
    :class: table-line
@@ -32,18 +32,31 @@ ESP32-WROOM has launched a total of two antenna packages, PCB on-board antenna a
 .. |Preface00| image:: ../_static/imgs/Preface/Preface00.png
 .. |Preface01| image:: ../_static/imgs/Preface/Preface01.png
 
-In this tutorial, the ESP32-WROOM is designed based on the PCB on-board antenna-packaged ESP32-WROOM-32E module. 
+As of the time this tutorial was written, the Freenove ESP32 WROOM Board is available in three flash memory capacity options: 4 MB, 8 MB, and 16 MB. The three versions can be easily distinguished by their respective board colors, while their functional pins and electrical characteristics remain identical.
 
 .. list-table:: 
-   :width: 80%
    :header-rows: 1 
-   :align: center
    :class: table-line
+   :width: 60%
+   :align: center
    
-   * -  ESP32-WROOM
-   * -  |Preface02|
+   * -  4 MB
+     -  8 MB
+     -  16 MB
+   
+   * -  |Preface45|
+     -  |Preface46|
+     -  |Preface47|
 
-.. |Preface02| image:: ../_static/imgs/Preface/Preface02.png
+.. |Preface45| image:: ../_static/imgs/Preface/Preface45.png
+.. |Preface46| image:: ../_static/imgs/Preface/Preface46.png
+.. |Preface47| image:: ../_static/imgs/Preface/Preface47.png
+
+**Notes:**
+
+1. All versions are fully compatible with all projects we provide for the Freenove ESP32 WROOM Board, regardless of flash memory capacity.
+
+2. For personal projects, you can choose the board version with the appropriate flash memory capacity based on your actual code size and storage requirements.
 
 The hardware interfaces of ESP32-WROOM are distributed as follows:
 

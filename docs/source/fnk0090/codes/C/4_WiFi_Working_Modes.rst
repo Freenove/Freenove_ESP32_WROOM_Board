@@ -134,7 +134,7 @@ Reference
     
         **local_ip:** station fixed IP address.
 
-        **subnet:**subnet mask
+        **subnet:** subnet mask
 
         **dns1,dns2:** optional parameter. define IP address of domain name server
     
@@ -297,9 +297,6 @@ Component List
 
    * -  |Chapter01_00|
      -  |Chapter01_01|
-
-.. |Chapter01_00| image:: ../_static/imgs/1_LED/Chapter01_00.png
-.. |Chapter01_01| image:: ../_static/imgs/1_LED/Chapter01_01.png
 
 Component knowledge
 ===================================

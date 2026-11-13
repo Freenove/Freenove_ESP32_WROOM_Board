@@ -5,6 +5,33 @@ FNK0090
 Freenove ESP32 WROOM Board
 ******************************************************
 
+As of the time this tutorial was written, the Freenove ESP32 WROOM Board is available in three flash memory capacity options: 4 MB, 8 MB, and 16 MB. The three versions can be easily distinguished by their respective board colors, while their functional pins and electrical characteristics remain identical.
+
+.. list-table:: 
+   :header-rows: 1 
+   :class: table-line
+   :width: 60%
+   :align: center
+   
+   * -  4 MB
+     -  8 MB
+     -  16 MB
+   
+   * -  |Preface45|
+     -  |Preface46|
+     -  |Preface47|
+
+.. |Preface45| image:: fnk0090/codes/_static/imgs/Preface/Preface45.png
+.. |Preface46| image:: fnk0090/codes/_static/imgs/Preface/Preface46.png
+.. |Preface47| image:: fnk0090/codes/_static/imgs/Preface/Preface47.png
+
+**Notes:**
+
+1. All versions are fully compatible with all projects we provide for the Freenove ESP32 WROOM Board, regardless of flash memory capacity.
+
+2. For personal projects, you can choose the board version with the appropriate flash memory capacity based on your actual code size and storage requirements.
+
+
 Download
 ====================================================
 
